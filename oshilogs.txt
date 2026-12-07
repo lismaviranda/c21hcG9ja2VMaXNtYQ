@@ -12,39 +12,51 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
 
 
 ===== [1/1] Lisma =====
-[1]Lisma       |10:02:11 | 06-12-2026| login OK @lismaviranda | score=4120 rank=1498
-[1]Lisma       |10:02:11 | 06-12-2026| serverTime=2026-12-06T10:02:10.000Z local=2026-12-06T10:02:11.119Z
+[1]Lisma       |11:10:01 | 07-12-2026| login OK @lismaviranda | score=4160 rank=1470
+[1]Lisma       |11:10:01 | 07-12-2026| serverTime=2026-12-07T11:10:01.000Z local=2026-12-07T11:10:01.651Z
 --> [1]Lisma menjalankan: Claim Daily
-[1]Lisma       |10:02:12 | 06-12-2026| daily: OK +10 poin score=4130
---> [1]Lisma menjalankan: Auto All Tasks (3 pending)
-[1]Lisma       |10:02:13 | 06-12-2026| [1/3] 90759784 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"90759784-723f-4ac9-a7d5-eb1f061a5d9a","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212943914690540 | proof=https://x.com/lismaviranda/status/2129516338879480026
-[1]Lisma       |10:02:13 | 06-12-2026| delay 10s...
-[1]Lisma       |10:02:25 | 06-12-2026| [2/3] 0bf243ec (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"90759784-723f-4ac9-a7d5-eb1f061a5d9a","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212943914690540 | proof=https://x.com/lismaviranda/status/2129516520085845682
-[1]Lisma       |10:02:25 | 06-12-2026| delay 10s...
-[1]Lisma       |10:02:36 | 06-12-2026| [3/3] 32761448 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"90759784-723f-4ac9-a7d5-eb1f061a5d9a","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212943914690540 | proof=https://x.com/lismaviranda/status/2129516417767813759
-[1]Lisma       |10:02:36 | 06-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
-[1]Lisma       |10:02:37 | 06-12-2026| [1/1] 90759784 (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"90759784-723f-4ac9-a7d5-eb1f061a5d9a","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2129439146905407 | proof=https://x.com/lismaviranda/status/2129516343261754377
+[1]Lisma       |11:10:03 | 07-12-2026| daily: OK +10 poin score=4170
+--> [1]Lisma menjalankan: Auto All Tasks (9 pending)
+[1]Lisma       |11:10:04 | 07-12-2026| [1/9] 505110c6 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"505110c6-5bfe-4421-9134-66fbb91e2eb3","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212987730392898 | proof=https://x.com/lismaviranda/status/2129895625830131800
+[1]Lisma       |11:10:04 | 07-12-2026| delay 10s...
+[1]Lisma       |11:10:15 | 07-12-2026| [2/9] 6a967d73 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"505110c6-5bfe-4421-9134-66fbb91e2eb3","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212987730392898 | proof=https://x.com/lismaviranda/status/2129895836361431834
+[1]Lisma       |11:10:15 | 07-12-2026| delay 10s...
+[1]Lisma       |11:10:26 | 07-12-2026| [3/9] 2c9d022a (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"505110c6-5bfe-4421-9134-66fbb91e2eb3","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212987730392898 | proof=https://x.com/lismaviranda/status/2129895808081153810
+[1]Lisma       |11:10:26 | 07-12-2026| delay 10s...
+[1]Lisma       |11:10:38 | 07-12-2026| [4/9] 55982424 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"505110c6-5bfe-4421-9134-66fbb91e2eb3","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212987730392898 | proof=https://x.com/lismaviranda/status/2129895758898425613
+[1]Lisma       |11:10:38 | 07-12-2026| delay 10s...
+[1]Lisma       |11:10:49 | 07-12-2026| [5/9] 233dd528 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"505110c6-5bfe-4421-9134-66fbb91e2eb3","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212987730392898 | proof=https://x.com/lismaviranda/status/2129896087587990698
+[1]Lisma       |11:10:49 | 07-12-2026| delay 10s...
+[1]Lisma       |11:11:00 | 07-12-2026| [6/9] 287ba7b3 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"505110c6-5bfe-4421-9134-66fbb91e2eb3","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212987730392898 | proof=https://x.com/lismaviranda/status/2129895979453637764
+[1]Lisma       |11:11:00 | 07-12-2026| delay 10s...
+[1]Lisma       |11:11:12 | 07-12-2026| [7/9] f630767f (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"505110c6-5bfe-4421-9134-66fbb91e2eb3","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212987730392898 | proof=https://x.com/lismaviranda/status/2129896232486400609
+[1]Lisma       |11:11:12 | 07-12-2026| delay 10s...
+[1]Lisma       |11:11:23 | 07-12-2026| [8/9] 6b35f643 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"505110c6-5bfe-4421-9134-66fbb91e2eb3","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212987730392898 | proof=https://x.com/lismaviranda/status/2129896221962902133
+[1]Lisma       |11:11:23 | 07-12-2026| delay 10s...
+[1]Lisma       |11:11:35 | 07-12-2026| [9/9] 37988698 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"505110c6-5bfe-4421-9134-66fbb91e2eb3","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212987730392898 | proof=https://x.com/lismaviranda/status/2129896336779743337
+[1]Lisma       |11:11:35 | 07-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
+[1]Lisma       |11:11:36 | 07-12-2026| [1/1] 505110c6 (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"505110c6-5bfe-4421-9134-66fbb91e2eb3","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2129877303928987 | proof=https://x.com/lismaviranda/status/2129896079895225076
 --> [1]Lisma menjalankan: Watch Anime
-[1]Lisma       |10:02:37 | 06-12-2026| watch: semua video sudah completed
+[1]Lisma       |11:11:36 | 07-12-2026| watch: semua video sudah completed
 --> [1]Lisma menjalankan: Read Article
-[1]Lisma       |10:02:39 | 06-12-2026| news: 38/38 artikel selesai dibaca
-[1]Lisma       |10:02:39 | 06-12-2026| mint eligibility: {"userId":"2011492164342333441","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@lismaviranda","status":"submitted","revision":"2ee02253-5f3b-45b8-95a1-d33d0bfa0
-[1]Lisma       |10:02:39 | 06-12-2026| news: semua artikel sudah dibaca
+[1]Lisma       |11:11:38 | 07-12-2026| news: 38/38 artikel selesai dibaca
+[1]Lisma       |11:11:39 | 07-12-2026| mint eligibility: {"userId":"2011492164342333441","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@lismaviranda","status":"submitted","revision":"2ee02253-5f3b-45b8-95a1-d33d0bfa0
+[1]Lisma       |11:11:39 | 07-12-2026| news: semua artikel sudah dibaca
 --> [1]Lisma menjalankan: Quiz Anime
 --> [1]Lisma menjalankan: Music Missions (realtime, bisa lama!)
-[1]Lisma       |10:02:41 | 06-12-2026| music: kedua misi sudah tercapai, stop
-[1]Lisma       |10:02:41 | 06-12-2026| mission music-listens-10: sudah diklaim
-[1]Lisma       |10:02:41 | 06-12-2026| mission music-minutes-30: sudah diklaim
-[1]Lisma       |10:02:41 | 06-12-2026| mission anime-completed-3: sudah diklaim
+[1]Lisma       |11:11:40 | 07-12-2026| music: kedua misi sudah tercapai, stop
+[1]Lisma       |11:11:40 | 07-12-2026| mission music-listens-10: sudah diklaim
+[1]Lisma       |11:11:40 | 07-12-2026| mission music-minutes-30: sudah diklaim
+[1]Lisma       |11:11:40 | 07-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Lisma menjalankan: Claim Missions
-[1]Lisma       |10:02:41 | 06-12-2026| mission music-listens-10: sudah diklaim
-[1]Lisma       |10:02:41 | 06-12-2026| mission music-minutes-30: sudah diklaim
-[1]Lisma       |10:02:41 | 06-12-2026| mission anime-completed-3: sudah diklaim
+[1]Lisma       |11:11:41 | 07-12-2026| mission music-listens-10: sudah diklaim
+[1]Lisma       |11:11:41 | 07-12-2026| mission music-minutes-30: sudah diklaim
+[1]Lisma       |11:11:41 | 07-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Lisma menjalankan: Check Eligibility
 
 --- eligibility [1]Lisma ---
-  @lismaviranda | score=4120 rank=1498
-  tasks    [#############-------] 6/9
+  @lismaviranda | score=4160 rank=1470
+  tasks    [#######-------------] 5/14
   mission  music-listens-10:      claimed
   mission  music-minutes-30:      claimed
   mission  anime-completed-3:     claimed
@@ -55,17 +67,17 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
   mint: requirementsMet=false mintOpen=false discord=true
 
 --> [1]Lisma menjalankan: Read Manga
-[1]Lisma       |10:02:43 | 06-12-2026| manga: 0/13 chapter belum completed
+[1]Lisma       |11:11:43 | 07-12-2026| manga: 0/13 chapter belum completed
 --> [1]Lisma menjalankan: Get Gift
-[1]Lisma       |10:02:45 | 06-12-2026| gift: 3/12 belum diterima
-[1]Lisma       |10:02:46 | 06-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Lisma       |10:02:48 | 06-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Lisma       |10:02:51 | 06-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Lisma       |11:11:45 | 07-12-2026| gift: 3/12 belum diterima
+[1]Lisma       |11:11:45 | 07-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Lisma       |11:11:48 | 07-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Lisma       |11:11:50 | 07-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
 --> [1]Lisma menjalankan: Setup Profile
-[1]Lisma       |10:02:53 | 06-12-2026| profile: bio="https://x.com/lismaviranda" fav=oshi rewardAt=1791693529
-[1]Lisma       |10:02:53 | 06-12-2026| profile: bonus sudah diklaim, skip
+[1]Lisma       |11:11:52 | 07-12-2026| profile: bio="https://x.com/lismaviranda" fav=oshi rewardAt=1791693529
+[1]Lisma       |11:11:52 | 07-12-2026| profile: bonus sudah diklaim, skip
 --> [1]Lisma menjalankan: Bind Wallet
-[1]Lisma       |10:02:53 | 06-12-2026| wallet: sudah terikat 6hbkXMTu93... (solana)
+[1]Lisma       |11:11:53 | 07-12-2026| wallet: sudah terikat 6hbkXMTu93... (solana)
 
 == RINGKASAN ==
-- Lisma: daily=claimed | tasks OK 4/4 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
+- Lisma: daily=claimed | tasks OK 10/10 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
